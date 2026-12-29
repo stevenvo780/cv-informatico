@@ -29,7 +29,7 @@ window.CV_DATA = {
       skillsLead: "Tecnologías que uso en producción, agrupadas por nivel cualitativo: Avanzado · Intermedio · Familiar.",
       skillsAllOpen: "Ver todas mis tecnologías",
       skillsAllNote: "Inventario completo, sin recortes: todo lo que he usado en producción o en proyectos propios, en orden alfabético.",
-      expLead: "Tres vínculos vigentes relevantes para backend e IA. La trayectoria completa, incluidos Critertec e INDOTEL, se conserva debajo. Los vínculos concurrentes mantienen su tipo de contrato.",
+      expLead: "Experiencia profesional y proyectos propios en backend e IA. Critertec finalizó en junio de 2026; Humanizar Systems es un emprendimiento propio y Finca Directa un vínculo por prestación de servicios. Trayectoria completa debajo.",
       expArchive: "Ver trayectoria completa",
       eduTitle: "Formación",
       langTitle: "Idiomas",
@@ -67,7 +67,7 @@ window.CV_DATA = {
       skillsLead: "Technologies I use in production, grouped by qualitative level: Advanced · Intermediate · Familiar.",
       skillsAllOpen: "See every technology",
       skillsAllNote: "Full inventory, nothing trimmed: everything I have used in production or in my own projects, alphabetically.",
-      expLead: "Three current engagements relevant to backend and AI. The full history, including Critertec and INDOTEL, is preserved below. Concurrent engagements retain their contract types.",
+      expLead: "Professional experience and own projects in backend and AI. The Critertec contract ended in June 2026; Humanizar Systems is my own venture, and Finca Directa is a service-contract engagement. Full history below.",
       expArchive: "View full career history",
       eduTitle: "Education",
       langTitle: "Languages",
@@ -476,13 +476,13 @@ window.CV_DATA = {
     {
       own: false,
       role: { es: "Desarrollador Backend", en: "Backend Developer" },
-      org: "Indie Levels Studio S.A.S",
+      org: "Indie Level Studio S.A.S.",
       tech: { es: "SQL · English · Unity · Unreal Engine · Roblox · C#", en: "SQL · English · Unity · Unreal Engine · Roblox · C#" },
-      period: { es: "jun. 2021 — actualidad", en: "Jun 2021 — present" },
+      period: { es: "jun. 2021 — sep. 2025", en: "Jun 2021 — Sep 2025" },
       loc: "Medellín, Antioquia, Colombia",
       tags: [
         { es: "Contrato a término fijo", en: "Fixed-term contract", t: "" },
-        { es: "Vigente", en: "Active", t: "gold" }
+        { es: "Finalizado", en: "Ended", t: "" }
       ],
       desc: {
         es: "Desarrollé y mantuve servicios y APIs REST backend (Node.js/TypeScript) para los productos de un estudio de videojuegos con clientes en todo el mundo. Escribí SQL para las consultas, las migraciones y los índices de la base de datos, y apliqué control de versiones con Git y pruebas para sostener releases estables. También trabajé con motores de videojuego: Unity, Unreal Engine y Roblox en C#. Trabajé en English con clientes de varios países.",
@@ -739,9 +739,9 @@ window.CV_DATA = {
       en: "Dominican Government portal (INDOTEL) for developing digital skills at national scale. I built the offline frontend with automatic sync so field registration worked even without a stable connection."
     },
     {
-      name: "Indie Levels Studio", url: "https://indielevelstudio.com",
-      es: "Estudio de videojuegos en Medellín que desarrolla títulos para clientes de todo el mundo. Como Desarrollador Backend, desarrollo y mantengo servicios y APIs de los productos del estudio.",
-      en: "Video game studio in Medellín building titles for clients worldwide. As Backend Developer, I develop and maintain the studio's product services and APIs."
+      name: "Indie Level Studio", url: "https://indielevelstudio.com",
+      es: "Estudio de videojuegos en Medellín que desarrolla títulos para clientes de todo el mundo. Como Desarrollador Backend desarrollé y mantuve servicios y APIs de los productos del estudio (jun. 2021 — sep. 2025).",
+      en: "Video game studio in Medellín building titles for clients worldwide. As Backend Developer I developed and maintained the studio's product services and APIs (Jun 2021 — Sep 2025)."
     },
     {
       name: "Humanizar Systems", url: "https://www.humanizar.co/",
@@ -754,9 +754,9 @@ window.CV_DATA = {
       en: "AI-agent SaaS platform: poly-repo of separate services (Next.js frontend, Cloud Run backend, socket.io hub, Docker workers), Zod contracts, HMAC webhooks and a custom MCP server. In production."
     },
     {
-      name: "Cafetería del Caos", url: "https://www.cafeteriadelcaos.com/",
-      es: "Comunidad intelectual virtual en Discord para el intercambio de ideas en filosofía, ciencia, literatura y arte.",
-      en: "Intellectual virtual community on Discord for exchanging ideas in philosophy, science, literature, and art."
+      name: "Cafetería del Caos",
+      es: "Proyecto pasado. Comunidad intelectual virtual en Discord para el intercambio de ideas en filosofía, ciencia, literatura y arte.",
+      en: "Past project. Intellectual virtual community on Discord for exchanging ideas in philosophy, science, literature, and art."
     },
     {
       name: "Mera Vuelta", url: "https://www.meravuelta.com/",
@@ -788,7 +788,7 @@ window.CV_DATA = {
         { name: "FIAR (frontend)", url: "https://fiar-front.vercel.app", star: true, es: "App web para gestión integral de créditos financieros.", en: "Web app for end-to-end financial-credit management." },
         { name: "Ultimate Terminal", url: "https://github.com/stevenvo780/ultimate-terminal", star: true, es: "Sistema distribuido de control remoto de terminales (Nexus/Worker): .deb, systemd, CI/CD por tags, Docker.", en: "Distributed remote terminal control system (Nexus/Worker): .deb, systemd, tag-based CI/CD, Docker." },
         { name: "Cristina CMS", url: "https://cristina-cms.vercel.app", star: true, es: "CMS editorial en Next.js 16 (RSC + Server Actions) + Neon Postgres + auth. En producción.", en: "Editorial CMS on Next.js 16 (RSC + Server Actions) + Neon Postgres + auth. In production." },
-        { name: "Cafetería del Caos (Next)", url: "https://cafeteria-del-caos-front-next.vercel.app", star: true, es: "Nueva versión optimizada de la red social de debates filosóficos.", en: "New optimized version of the philosophical-debate social network." },
+        { name: "Cafetería del Caos (Next)", star: true, es: "Proyecto pasado. Nueva versión optimizada de la red social de debates filosóficos.", en: "Past project. New optimized version of the philosophical-debate social network." },
         { name: "Jarvis IA V2", url: "https://github.com/stevenvo780/jarvisIAV2", star: false, es: "Asistente multimodal local: LLMs GPU (vLLM/CUDA), RAG híbrido (ChromaDB + BGE-M3 + BM25), voz (Whisper/TTS), Docker.", en: "Local multimodal assistant: GPU LLMs (vLLM/CUDA), hybrid RAG (ChromaDB + BGE-M3 + BM25), voice (Whisper/TTS), Docker." },
         { name: "Chat LLM Local (GPU)", url: "https://github.com/stevenvo780/IA", star: false, es: "Chat sobre LLMs cuantizados (GGUF) con llama-cpp-python en GPU NVIDIA: FastAPI backend, multi-GPU VRAM.", en: "Chat over quantized LLMs (GGUF) with llama-cpp-python on NVIDIA GPU: FastAPI backend, multi-GPU VRAM." },
         { name: "Warehouse Management", url: "https://github.com/stevenvo780/warehouse-management", star: false, es: "Sistema full-stack de bodegas (React 19 + TypeScript + Firebase + Vite): inventario multi-bodega, roles, analítica.", en: "Full-stack warehouse system (React 19 + TypeScript + Firebase + Vite): multi-warehouse inventory, roles, analytics." },
@@ -882,7 +882,7 @@ window.CV_DATA = {
   /* ---------- Contact ---------- */
   contact: [
     { label: { es: "Email", en: "Email" }, value: "stevenvallejo780@gmail.com", url: "mailto:stevenvallejo780@gmail.com" },
-    { label: { es: "Teléfono / WhatsApp", en: "Phone / WhatsApp" }, value: "+57 304 637 4368", url: "https://wa.me/573046374368" },
+    { label: { es: "WhatsApp · asistente", en: "WhatsApp · assistant" }, value: "+57 302 395 4534", url: "https://wa.me/573023954534" },
     { label: { es: "Ubicación", en: "Location" }, value: { es: "Medellín, Antioquia, Colombia · GMT-5", en: "Medellín, Antioquia, Colombia · GMT-5" } },
     { label: { es: "Web personal", en: "Personal website" }, value: "stevenvallejo.com", url: "https://stevenvallejo.com" },
     { label: { es: "Servicios", en: "Services" }, value: "praxis.stevenvallejo.com", url: "https://praxis.stevenvallejo.com" },
@@ -905,7 +905,7 @@ window.CV_RESUME = {
   "featuredOrgs": [
     "Critertec",
     "Finca Directa S.A.S",
-    "Indie Levels Studio S.A.S",
+    "Indie Level Studio S.A.S.",
     "Humanizar Systems"
   ],
   "experienceSummary": [
@@ -950,4 +950,21 @@ window.CV_RESUME = {
     "es": "Trayectoria completa —Soy Digital · INDOTEL, ZENIT, INS, Kambban, SENA/SIPAEM, IQpixels y el freelance desde 2013— y portafolio:",
     "en": "Full history —Soy Digital · INDOTEL, ZENIT, INS, Kambban, SENA/SIPAEM, IQpixels and freelance work since 2013— and portfolio:"
   }
+};
+
+// Variante de candidatura SysAdmin/DevOps. Conserva los hechos de la fuente maestra.
+window.CV_RESUME_SYSADMIN = {
+  ...window.CV_RESUME,
+  role: 'Administrador de Sistemas · DevOps',
+  profile: {
+    es: 'Administrador de sistemas y desarrollador con 13 años programando y más de una década de sistemas en producción. Experiencia como SysAdmin y CTO / Jefe de Sistemas: Linux, Docker, Bash, redes, respaldos, monitoreo, hardening y CI/CD; administración de PostgreSQL y MySQL. Automatizo tareas operativas con Python y Node.js y despliego servicios en GCP / Cloud Run. Experiencia de liderazgo de mesa de ayuda y soporte en Critertec durante un año.',
+  },
+  featuredOrgs: ['Critertec', 'Humanizar Systems', 'Finca Directa S.A.S', 'Indie Level Studio S.A.S.'],
+  experienceSummary: ['Critertec', 'Humanizar Systems', 'Finca Directa S.A.S', 'Indie Level Studio S.A.S.'].map(org => window.CV_RESUME.experienceSummary[window.CV_RESUME.featuredOrgs.indexOf(org)]),
+  skillFocus: [
+    ['Sistemas y operación', 'Linux · Bash · Docker · redes · respaldos · monitoreo · hardening · Nginx'],
+    ['Cloud y entrega', 'GCP · Cloud Run · Git · GitHub · CI/CD'],
+    ['Datos y automatización', 'PostgreSQL · MySQL · SQL · Python · Node.js · TypeScript'],
+  ],
+  projects: window.CV_RESUME.projects.filter(p => ['Cauce V3', 'Ágora'].includes(p.name)),
 };
